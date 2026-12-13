@@ -1,0 +1,135 @@
+# =============================================================
+# Python
+# =============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# =============================================================
+# Poetry
+# (poetry.lock DEVE ser versionado: é uma aplicação, não uma biblioteca)
+# =============================================================
+poetry.toml
+
+# =============================================================
+# Testes, cobertura e linters
+# =============================================================
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+
+# =============================================================
+# Segredos e configuração local
+# =============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# =============================================================
+# Banco de dados e dados locais
+# =============================================================
+*.sqlite3
+*.db
+pgdata/
+postgres-data/
+db-data/
+*.dump
+*.sql.gz
+
+# =============================================================
+# Docker (override local do Compose)
+# =============================================================
+docker-compose.override.yml
+compose.override.yml
+
+# =============================================================
+# Logs e temporários
+# =============================================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+
+# =============================================================
+# Editores e sistemas operacionais
+# =============================================================
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================================================
+# Ferramentas de IA e arquivos de mentor/agente
+# =============================================================
+# Codex (OpenAI)
+AGENTS.md
+AGENTS.override.md
+.codex/
+
+# Claude Code
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
+
+# VibeWise
+.vibe-wise/
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+
+# GitHub Copilot
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/chatmodes/
+
+# Windsurf, Gemini, Aider, Continue, Cline, Roo, Kiro, Spec Kit
+.windsurf/
+.windsurfrules
+GEMINI.md
+.gemini/
+.aider*
+.continue/
+.clinerules
+.cline/
+.roo/
+.roomodes
+.kiro/
+.specify/
+
+# Notas pessoais de estudo e progresso (opcional: remova a linha se quiser publicar)
+docs/PROGRESS.md
