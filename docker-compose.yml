@@ -2,7 +2,7 @@ services:
 
   db:
     image: postgres:17
-    env_files:
+    env_file:
       - .env
     volumes:
       - pgdata:/var/lib/postgresql/data
