@@ -1,0 +1,32 @@
+# Controle de versão e ferramentas
+.git
+.gitignore
+.vscode
+.idea
+
+# Segredos e configuração local
+**/.env
+**/.env.*
+!**/.env.example
+
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+**/.coverage
+**/htmlcov
+**/.venv
+**/venv
+
+# Arquivos pessoais e documentação
+docs
+README.md
+AGENTS.md
+.codex
+
+# Docker/Compose
+Dockerfile
+docker-compose*.yml
+compose*.yaml
+compose*.yml
