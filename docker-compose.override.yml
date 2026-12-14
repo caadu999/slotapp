@@ -1,0 +1,15 @@
+services:
+  api:
+    build:
+      target: dev
+    ports:
+      - "8000:8000"
+    volumes:
+
+      - ./src:/app/src
+      - ./tests:/app/tests
+
+
+  db:
+    ports:
+      - "127.0.0.1:5432:5432"   
